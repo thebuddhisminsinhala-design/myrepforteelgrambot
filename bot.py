@@ -75,7 +75,7 @@ EMOJI_FONT_URL = "https://cdn.jsdelivr.net/gh/googlefonts/noto-emoji@main/fonts/
 MESSAGES = {
     "private_chat_not_allowed": f"Hi! යාලූ...👋🏻☺️ මමයි {BOT_NAME}, මගෙත් එක්ක Chat කරන්න අපේ Group එකට join වෙන්න 🤗",
     "not_a_member": "AI පාවිච්චි කරන්න අපේ channel දෙකටම join වෙන්න 🤍🌿",
-    "waiting": "පොඩ්ඩක් ඉන්න යාලු...😚🪄",
+    "waiting": "පොඩ්ඩක් ඉන්න යාලු.....😚🪄",
     "error": "අයියෝ... Diagram එක හැදෙද්දි පොඩි අවුලක් ආවා යාලු 🥹"
 }
 
